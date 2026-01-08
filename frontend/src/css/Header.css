@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+.modern-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    background: #030819;
+    backdrop-filter: blur(15px); 
+    border-bottom: 1px solid rgba(56, 189, 248, 0.2); 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: default;
+}
+
+.logo-icon {
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.5));
+}
+
+.logo-text {
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #f1f5f9;
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: #38bdf8; 
+    text-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+}
+
+
+.header-user-info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding-right: 20px;
+}
+
+.user-role {
+    font-size: 0.65rem;
+    color: #38bdf8;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.user-name {
+    font-size: 0.9rem;
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+
+.logout-simple-btn {
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #f87171;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logout-simple-btn:hover {
+    background: #ef4444;
+    color: white;
+    border-color: #ef4444;
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
+    transform: translateY(-1px);
+}
+
+.logout-simple-btn:active {
+    transform: translateY(0);
+}
+
+
+@media (max-width: 600px) {
+    .modern-header {
+        padding: 0 20px;
+        height: 70px;
+    }
+
+    .user-details {
+        display: none; 
+    }
+
+    .logo-text {
+        font-size: 0.9rem;
+    }
+}
